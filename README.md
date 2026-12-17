@@ -12,4 +12,4 @@ Dashboard pasien responsif sederhana yang dibuat dengan HTML, CSS, dan JavaScrip
 
 ## Menjalankan
 
-Buka `index.html` di browser. Jangan gunakan data pasien nyata pada demo ini.
+Buka `index.html` di browser, atau kunjungi [dashboard GitHub Pages](https://nurulantsyh-create.github.io/nurulanstasya/). Jangan gunakan data pasien nyata pada demo ini.
